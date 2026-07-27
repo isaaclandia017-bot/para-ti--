@@ -1,0 +1,2922 @@
+/* =======================================================
+   PARA SAMI 💜
+   Diseñado con mucho amor
+   Parte 1/8
+======================================================= */
+
+
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+    color:white;
+
+    background:#0f001f;
+
+}
+
+
+
+
+/* ========================= */
+/* VARIABLES */
+/* ========================= */
+
+:root{
+
+--morado:#7d3cff;
+--morado2:#b56cff;
+--rosa:#ff8ed8;
+--rosa2:#ffc2ea;
+--blanco:#ffffff;
+--gris:#d9d9d9;
+
+--glass:rgba(255,255,255,.08);
+
+--glass2:rgba(255,255,255,.15);
+
+--shadow:
+0 15px 40px rgba(0,0,0,.35);
+
+--radius:30px;
+
+}
+
+
+
+
+/* ========================= */
+/* FONDO PRINCIPAL */
+/* ========================= */
+
+.background{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:
+
+linear-gradient(
+
+rgba(20,0,45,.85),
+
+rgba(90,0,130,.65)
+
+),
+
+url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=2200");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+z-index:-6;
+
+}
+
+
+
+
+
+/* ========================= */
+/* CAPA OSCURA */
+/* ========================= */
+
+.overlay{
+
+position:fixed;
+
+width:100%;
+height:100%;
+
+background:
+
+linear-gradient(
+
+180deg,
+
+rgba(0,0,0,.15),
+
+rgba(0,0,0,.45)
+
+);
+
+z-index:-5;
+
+}
+
+
+
+
+/* ========================= */
+/* ESTRELLAS */
+/* ========================= */
+
+.stars{
+
+position:fixed;
+
+width:100%;
+height:100%;
+
+background-image:
+
+url("https://www.transparenttextures.com/patterns/stardust.png");
+
+opacity:.45;
+
+animation:
+
+starsMove 70s linear infinite;
+
+pointer-events:none;
+
+z-index:-4;
+
+}
+
+
+
+@keyframes starsMove{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-1200px);
+
+}
+
+}
+
+
+
+
+
+/* ========================= */
+/* TODAS LAS PANTALLAS */
+/* ========================= */
+
+.pantalla{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+padding:70px 8%;
+
+position:relative;
+
+}
+
+
+
+
+/* ========================= */
+/* CLASE OCULTO */
+/* ========================= */
+
+.oculto{
+
+display:none;
+
+}
+
+
+
+
+
+/* ========================= */
+/* LUNA */
+/* ========================= */
+
+.moon{
+
+width:180px;
+
+height:180px;
+
+object-fit:cover;
+
+border-radius:50%;
+
+margin-bottom:40px;
+
+box-shadow:
+
+0 0 50px rgba(255,255,255,.5),
+
+0 0 120px rgba(179,115,255,.6);
+
+animation:
+
+moon 5s ease-in-out infinite;
+
+}
+
+
+
+@keyframes moon{
+
+0%{
+
+transform:
+
+translateY(0px);
+
+}
+
+50%{
+
+transform:
+
+translateY(-15px);
+
+}
+
+100%{
+
+transform:
+
+translateY(0px);
+
+}
+
+}
+
+
+
+
+/* ========================= */
+/* TITULOS */
+/* ========================= */
+
+h1{
+
+font-family:'Pacifico',cursive;
+
+font-size:65px;
+
+text-align:center;
+
+line-height:1.2;
+
+margin-bottom:25px;
+
+text-shadow:
+
+0 0 25px rgba(255,180,255,.5);
+
+}
+
+
+
+h2{
+
+font-size:38px;
+
+margin-bottom:20px;
+
+}
+
+
+
+h3{
+
+font-size:24px;
+
+letter-spacing:3px;
+
+text-transform:uppercase;
+
+color:#ffd4ff;
+
+margin-bottom:20px;
+
+}
+
+
+
+
+/* ========================= */
+/* PARRAFOS */
+/* ========================= */
+
+p{
+
+font-size:20px;
+
+line-height:1.9;
+
+max-width:900px;
+
+text-align:center;
+
+color:#f5e8ff;
+
+margin-bottom:30px;
+
+}
+
+
+
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+
+button{
+
+padding:
+
+18px 45px;
+
+border:none;
+
+border-radius:100px;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+color:white;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#7d3cff,
+
+#d96dff
+
+);
+
+box-shadow:
+
+0 10px 30px rgba(120,0,255,.45);
+
+transition:.45s;
+
+}
+
+
+
+button:hover{
+
+transform:
+
+translateY(-8px)
+
+scale(1.05);
+
+box-shadow:
+
+0 20px 40px rgba(210,80,255,.55);
+
+}
+
+
+
+
+
+/* ========================= */
+/* PANTALLA INICIO */
+/* ========================= */
+
+.inicio{
+
+text-align:center;
+
+}
+
+
+
+.inicio h1{
+
+max-width:900px;
+
+}
+
+
+
+.inicio p{
+
+max-width:700px;
+
+}
+
+
+
+
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+
+width:340px;
+
+height:340px;
+
+object-fit:cover;
+
+border-radius:50%;
+
+border:8px solid rgba(255,255,255,.15);
+
+box-shadow:
+
+0 0 40px rgba(255,255,255,.3);
+
+margin-bottom:40px;
+
+transition:.5s;
+
+}
+
+
+
+.hero:hover{
+
+transform:
+
+scale(1.05)
+
+rotate(2deg);
+
+}
+/* =======================================================
+   PARTE 2
+   MENÚ PREMIUM + CARDS
+=======================================================*/
+
+
+
+
+
+/* ========================= */
+/* INTRO */
+/* ========================= */
+
+.intro{
+
+text-align:center;
+
+gap:25px;
+
+}
+
+.intro h1{
+
+font-size:70px;
+
+}
+
+.intro h2{
+
+font-size:38px;
+
+color:#ffc5ff;
+
+}
+
+.intro p{
+
+max-width:750px;
+
+}
+
+
+
+
+
+/* ========================= */
+/* MENÚ */
+/* ========================= */
+
+.menu{
+
+text-align:center;
+
+}
+
+.menu h1{
+
+margin-bottom:15px;
+
+}
+
+.menu p{
+
+margin-bottom:60px;
+
+}
+
+
+
+
+
+/* ========================= */
+/* CONTENEDOR CARDS */
+/* ========================= */
+
+.cards{
+
+width:100%;
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:35px;
+
+max-width:1400px;
+
+}
+
+
+
+
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card{
+
+position:relative;
+
+overflow:hidden;
+
+cursor:pointer;
+
+border-radius:30px;
+
+background:
+
+rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:
+
+1px solid rgba(255,255,255,.15);
+
+box-shadow:
+
+0 15px 40px rgba(0,0,0,.35);
+
+transition:.45s;
+
+min-height:330px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+}
+
+
+
+
+
+.card:hover{
+
+transform:
+
+translateY(-18px)
+
+scale(1.04);
+
+box-shadow:
+
+0 25px 60px rgba(171,93,255,.45);
+
+}
+
+
+
+
+
+/* ========================= */
+/* BRILLO */
+/* ========================= */
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+top:-120%;
+
+left:-60%;
+
+width:120%;
+
+height:300%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.35),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+transition:.9s;
+
+}
+
+
+
+
+
+.card:hover::before{
+
+left:180%;
+
+}
+
+
+
+
+
+/* ========================= */
+/* IMAGEN CARD */
+/* ========================= */
+
+.card img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+
+
+
+
+.card:hover img{
+
+transform:
+
+scale(1.12);
+
+}
+
+
+
+
+
+/* ========================= */
+/* TITULO CARD */
+/* ========================= */
+
+.card h2{
+
+padding:25px;
+
+font-size:25px;
+
+color:white;
+
+text-align:center;
+
+}
+
+
+
+
+
+/* ========================= */
+/* EFECTO VIDRIO */
+/* ========================= */
+
+.card::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:
+
+linear-gradient(
+
+180deg,
+
+transparent,
+
+rgba(255,255,255,.08)
+
+);
+
+pointer-events:none;
+
+}
+
+
+
+
+
+/* ========================= */
+/* BOTÓN VOLVER */
+/* ========================= */
+
+.volver{
+
+position:absolute;
+
+top:40px;
+
+left:50px;
+
+padding:
+
+14px 30px;
+
+border-radius:100px;
+
+background:
+
+rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+border:
+
+1px solid rgba(255,255,255,.15);
+
+cursor:pointer;
+
+transition:.4s;
+
+font-weight:600;
+
+}
+
+
+
+
+
+.volver:hover{
+
+transform:
+
+translateY(-5px);
+
+background:
+
+rgba(180,90,255,.25);
+
+}
+
+
+
+
+
+/* ========================= */
+/* CONTENIDO */
+/* ========================= */
+
+.contenido{
+
+width:100%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:70px;
+
+max-width:1500px;
+
+}
+
+
+
+
+
+/* ========================= */
+/* TEXTO */
+/* ========================= */
+
+.texto{
+
+flex:1;
+
+}
+
+
+
+
+
+.texto span{
+
+display:inline-block;
+
+padding:
+
+10px 18px;
+
+border-radius:100px;
+
+background:
+
+rgba(255,255,255,.08);
+
+margin-bottom:25px;
+
+font-size:15px;
+
+letter-spacing:2px;
+
+}
+
+
+
+
+
+.texto h1{
+
+font-size:60px;
+
+text-align:left;
+
+}
+
+
+
+
+
+.texto p{
+
+text-align:left;
+
+max-width:650px;
+
+}
+
+
+
+
+
+/* ========================= */
+/* IMAGENES */
+/* ========================= */
+
+.imagen{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+
+
+
+
+.imagen img{
+
+width:100%;
+
+max-width:520px;
+
+border-radius:35px;
+
+object-fit:cover;
+
+transition:.55s;
+
+box-shadow:
+
+0 20px 50px rgba(0,0,0,.45);
+
+}
+
+
+
+
+
+.imagen img:hover{
+
+transform:
+
+scale(1.05)
+
+rotate(2deg);
+
+}
+
+
+
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:950px){
+
+.contenido{
+
+flex-direction:column;
+
+}
+
+.texto h1{
+
+text-align:center;
+
+font-size:45px;
+
+}
+
+.texto p{
+
+text-align:center;
+
+}
+
+.volver{
+
+left:20px;
+
+top:20px;
+
+}
+
+}
+/* =======================================================
+   PARTE 3
+   MUNDOS / CAPÍTULOS
+=======================================================*/
+
+
+/* ================================= */
+/* TODAS LAS SECCIONES */
+/* ================================= */
+
+.seccion{
+
+position:relative;
+
+overflow:hidden;
+
+min-height:100vh;
+
+}
+
+
+
+
+/* Capa oscura para todos los fondos */
+
+.seccion::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:rgba(0,0,0,.45);
+
+backdrop-filter:blur(2px);
+
+z-index:0;
+
+}
+
+
+
+/* Todo el contenido encima */
+
+.seccion>*{
+
+position:relative;
+
+z-index:2;
+
+}
+
+
+
+
+/* ================================= */
+/* CAPÍTULO 1 */
+/* MI LUGAR FAVORITO */
+/* ================================= */
+
+#amor{
+
+background:
+
+linear-gradient(
+
+rgba(50,0,90,.60),
+
+rgba(20,0,35,.75)
+
+),
+
+url("https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=2200");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+
+
+
+
+/* ================================= */
+/* VERANO */
+/* ================================= */
+
+#verano{
+
+background:
+
+linear-gradient(
+
+rgba(255,120,50,.35),
+
+rgba(70,0,90,.55)
+
+),
+
+url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=2200");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+
+
+
+
+/* ================================= */
+/* KITTY */
+/* ================================= */
+
+#kitty{
+
+background:
+
+linear-gradient(
+
+rgba(255,170,220,.45),
+
+rgba(160,70,255,.45)
+
+),
+
+url("https://i.pinimg.com/736x/57/c8/9a/57c89a31528936a04cb97d12dd8717e5.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+
+
+
+
+/* ================================= */
+/* FNAF */
+/* ================================= */
+
+#fnaf{
+
+background:
+
+linear-gradient(
+
+rgba(0,0,0,.75),
+
+rgba(60,0,80,.60)
+
+),
+
+url("https://images.unsplash.com/photo-1511512578047-dfb367046420?w=2200");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+
+
+
+
+/* ================================= */
+/* RATITA */
+/* ================================= */
+
+#hamsters{
+
+background:
+
+linear-gradient(
+
+rgba(140,80,255,.45),
+
+rgba(30,0,70,.55)
+
+),
+
+url("https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=2200");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+
+
+
+
+/* ================================= */
+/* MÚSICA */
+/* ================================= */
+
+#musica{
+
+background:
+
+linear-gradient(
+
+rgba(20,0,50,.65),
+
+rgba(120,40,180,.45)
+
+),
+
+url("https://i.ytimg.com/vi/HsTDPDgxksw/mqdefault.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+
+
+
+
+/* ================================= */
+/* FINAL */
+/* ================================= */
+
+.final{
+
+background:
+
+linear-gradient(
+
+rgba(20,0,60,.75),
+
+rgba(80,20,150,.55)
+
+),
+
+url("https://cdn.phototourl.com/member/2026-07-26-b2e77c1b-4338-497f-ac15-501032ab3f5f.png");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+text-align:center;
+
+}
+
+
+
+
+
+/* ================================= */
+/* IMAGEN FINAL */
+/* ================================= */
+
+.final-img{
+
+width:220px;
+
+height:220px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:8px solid rgba(255,255,255,.20);
+
+box-shadow:
+
+0 0 45px rgba(255,255,255,.30),
+
+0 0 100px rgba(190,110,255,.55);
+
+margin-bottom:35px;
+
+animation:
+
+latido 3s infinite;
+
+}
+
+
+
+
+
+@keyframes latido{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.06);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+
+
+
+
+/* ================================= */
+/* EFECTO CRISTAL */
+/* ================================= */
+
+.texto{
+
+background:
+
+rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+padding:40px;
+
+border-radius:30px;
+
+border:
+
+1px solid rgba(255,255,255,.12);
+
+box-shadow:
+
+0 15px 45px rgba(0,0,0,.30);
+
+}
+
+
+
+
+
+/* ================================= */
+/* IMÁGENES */
+/* ================================= */
+
+.imagen img{
+
+border:
+
+5px solid rgba(255,255,255,.15);
+
+}
+
+
+
+
+
+.imagen img:hover{
+
+box-shadow:
+
+0 20px 60px rgba(200,100,255,.40);
+
+}
+
+
+
+
+
+/* ================================= */
+/* SCROLL SUAVE */
+/* ================================= */
+
+body{
+
+scroll-behavior:smooth;
+
+}
+
+
+
+
+
+/* ================================= */
+/* SELECCIÓN */
+/* ================================= */
+
+::selection{
+
+background:#c470ff;
+
+color:white;
+
+}
+
+
+
+
+
+/* ================================= */
+/* BARRA DE SCROLL */
+/* ================================= */
+
+::-webkit-scrollbar{
+
+width:12px;
+
+}
+
+
+
+::-webkit-scrollbar-track{
+
+background:#170026;
+
+}
+
+
+
+::-webkit-scrollbar-thumb{
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#d26cff,
+
+#7f36ff
+
+);
+
+border-radius:50px;
+
+}
+/* =======================================================
+   PARTE 4
+   EFECTOS PREMIUM
+=======================================================*/
+
+
+
+/* ========================= */
+/* APARICIÓN SUAVE */
+/* ========================= */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:
+translateY(60px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+translateY(0);
+
+}
+
+}
+
+
+
+.pantalla{
+
+animation:
+fadeUp
+1s ease;
+
+}
+
+
+
+
+
+/* ========================= */
+/* EFECTO CRISTAL PREMIUM */
+/* ========================= */
+
+.card,
+.texto,
+.volver{
+
+backdrop-filter:
+blur(22px);
+
+-webkit-backdrop-filter:
+blur(22px);
+
+}
+
+
+
+
+
+/* ========================= */
+/* BRILLO DE LAS CARDS */
+/* ========================= */
+
+.card{
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+top:-100%;
+
+left:-60%;
+
+width:70%;
+
+height:320%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.45),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+transition:1s;
+
+}
+
+
+
+.card:hover::before{
+
+left:180%;
+
+}
+
+
+
+
+
+/* ========================= */
+/* TARJETAS FLOTANTES */
+/* ========================= */
+
+.card{
+
+animation:
+
+flotar 6s ease-in-out infinite;
+
+}
+
+
+
+.card:nth-child(2){
+
+animation-delay:.5s;
+
+}
+
+.card:nth-child(3){
+
+animation-delay:1s;
+
+}
+
+.card:nth-child(4){
+
+animation-delay:1.5s;
+
+}
+
+.card:nth-child(5){
+
+animation-delay:2s;
+
+}
+
+.card:nth-child(6){
+
+animation-delay:2.5s;
+
+}
+
+.card:nth-child(7){
+
+animation-delay:3s;
+
+}
+
+
+
+@keyframes flotar{
+
+0%{
+
+transform:
+translateY(0px);
+
+}
+
+50%{
+
+transform:
+translateY(-12px);
+
+}
+
+100%{
+
+transform:
+translateY(0px);
+
+}
+
+}
+
+
+
+
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+
+button{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+
+button::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:100%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.35),
+
+transparent
+
+);
+
+transition:.8s;
+
+}
+
+
+
+button:hover::before{
+
+left:150%;
+
+}
+
+
+
+
+
+/* ========================= */
+/* SOMBRAS DEL TEXTO */
+/* ========================= */
+
+.texto h1{
+
+text-shadow:
+
+0 0 18px rgba(255,170,255,.5);
+
+}
+
+
+
+.texto span{
+
+color:#ffd8ff;
+
+font-weight:bold;
+
+}
+
+
+
+
+
+/* ========================= */
+/* IMÁGENES */
+/* ========================= */
+
+.imagen{
+
+perspective:1200px;
+
+}
+
+
+
+.imagen img{
+
+transition:
+
+.7s;
+
+}
+
+
+
+.imagen img:hover{
+
+transform:
+
+rotateY(-8deg)
+
+rotateX(5deg)
+
+scale(1.05);
+
+}
+
+
+
+
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+
+animation:
+
+heroFloat 5s ease-in-out infinite;
+
+}
+
+
+
+@keyframes heroFloat{
+
+0%{
+
+transform:
+translateY(0);
+
+}
+
+50%{
+
+transform:
+translateY(-15px);
+
+}
+
+100%{
+
+transform:
+translateY(0);
+
+}
+
+}
+
+
+
+
+
+/* ========================= */
+/* TITULOS */
+/* ========================= */
+
+h1{
+
+animation:
+
+fadeUp
+1.2s ease;
+
+}
+
+h2{
+
+animation:
+
+fadeUp
+1.3s ease;
+
+}
+
+p{
+
+animation:
+
+fadeUp
+1.5s ease;
+
+}
+
+
+
+
+
+/* ========================= */
+/* HOVER TEXTO */
+/* ========================= */
+
+.texto{
+
+transition:.45s;
+
+}
+
+
+
+.texto:hover{
+
+transform:
+
+translateY(-6px);
+
+box-shadow:
+
+0 20px 60px rgba(170,80,255,.35);
+
+}
+
+
+
+
+
+/* ========================= */
+/* EFECTO SOBRE FOTO FINAL */
+/* ========================= */
+
+.final-img{
+
+transition:.7s;
+
+}
+
+
+
+.final-img:hover{
+
+transform:
+
+rotate(5deg)
+
+scale(1.08);
+
+}
+
+
+
+
+
+/* ========================= */
+/* DEGRADADO EN TÍTULOS */
+/* ========================= */
+
+.menu h1,
+.final h1{
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#ffffff,
+
+#ffc3ff,
+
+#8e5dff
+
+);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+
+
+
+
+/* ========================= */
+/* CURSOR */
+/* ========================= */
+
+button,
+.card,
+.volver{
+
+cursor:pointer;
+
+}
+
+
+
+
+
+/* ========================= */
+/* TRANSICIONES */
+/* ========================= */
+
+*{
+
+transition:
+
+background .35s,
+
+color .35s,
+
+box-shadow .35s,
+
+transform .35s;
+
+}
+/* =======================================================
+   PARTE 5
+   RESPONSIVE + DETALLES PREMIUM
+=======================================================*/
+
+
+/* ===================================== */
+/* TARJETAS MÁS ELEGANTES */
+/* ===================================== */
+
+.card{
+
+border-radius:35px;
+
+overflow:hidden;
+
+}
+
+.card img{
+
+display:block;
+
+}
+
+.card h2{
+
+background:
+
+linear-gradient(
+180deg,
+rgba(25,0,45,.15),
+rgba(25,0,45,.55)
+);
+
+}
+
+
+
+
+
+/* ===================================== */
+/* LÍNEA DECORATIVA */
+/* ===================================== */
+
+.texto h1::after{
+
+content:"";
+
+display:block;
+
+width:120px;
+
+height:5px;
+
+margin-top:18px;
+
+border-radius:100px;
+
+background:
+
+linear-gradient(
+90deg,
+#ffb8ff,
+#8d5cff
+);
+
+}
+
+
+
+
+
+/* ===================================== */
+/* CAJAS */
+/* ===================================== */
+
+.texto{
+
+border:
+
+1px solid rgba(255,255,255,.18);
+
+}
+
+
+
+
+
+/* ===================================== */
+/* IMÁGENES */
+/* ===================================== */
+
+.imagen img{
+
+aspect-ratio:4/5;
+
+}
+
+
+
+
+
+/* ===================================== */
+/* FOTO HERO */
+/* ===================================== */
+
+.hero{
+
+max-width:350px;
+
+aspect-ratio:1;
+
+}
+
+
+
+
+
+/* ===================================== */
+/* BOTÓN REINICIAR */
+/* ===================================== */
+
+#reiniciar{
+
+margin-top:35px;
+
+}
+
+
+
+
+
+/* ===================================== */
+/* FOOTER (para futuro) */
+/* ===================================== */
+
+footer{
+
+padding:40px;
+
+text-align:center;
+
+font-size:15px;
+
+color:#dadada;
+
+}
+
+
+
+
+
+/* ===================================== */
+/* TABLET */
+/* ===================================== */
+
+@media (max-width:1000px){
+
+h1{
+
+font-size:52px;
+
+}
+
+h2{
+
+font-size:30px;
+
+}
+
+p{
+
+font-size:18px;
+
+}
+
+.cards{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+.hero{
+
+width:280px;
+
+height:280px;
+
+}
+
+.imagen img{
+
+max-width:420px;
+
+}
+
+}
+
+
+
+
+
+/* ===================================== */
+/* CELULAR */
+/* ===================================== */
+
+@media (max-width:768px){
+
+body{
+
+overflow-x:hidden;
+
+}
+
+.pantalla{
+
+padding:
+
+110px 25px 60px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+gap:28px;
+
+}
+
+.card{
+
+min-height:280px;
+
+}
+
+.card img{
+
+height:180px;
+
+}
+
+.hero{
+
+width:220px;
+
+height:220px;
+
+}
+
+.moon{
+
+width:140px;
+
+height:140px;
+
+}
+
+.texto{
+
+padding:28px;
+
+}
+
+.texto h1{
+
+font-size:34px;
+
+}
+
+.texto p{
+
+font-size:17px;
+
+line-height:1.8;
+
+}
+
+.imagen img{
+
+max-width:100%;
+
+}
+
+button{
+
+width:100%;
+
+max-width:320px;
+
+}
+
+.volver{
+
+font-size:14px;
+
+padding:12px 20px;
+
+}
+
+}
+
+
+
+
+
+/* ===================================== */
+/* CELULARES PEQUEÑOS */
+/* ===================================== */
+
+@media (max-width:480px){
+
+h1{
+
+font-size:28px;
+
+}
+
+h2{
+
+font-size:23px;
+
+}
+
+h3{
+
+font-size:17px;
+
+}
+
+p{
+
+font-size:16px;
+
+}
+
+.hero{
+
+width:180px;
+
+height:180px;
+
+}
+
+.moon{
+
+width:110px;
+
+height:110px;
+
+}
+
+.texto{
+
+padding:22px;
+
+}
+
+.card h2{
+
+font-size:21px;
+
+}
+
+}
+
+
+
+
+
+/* ===================================== */
+/* PANTALLAS MUY GRANDES */
+/* ===================================== */
+
+@media (min-width:1700px){
+
+.contenido{
+
+max-width:1700px;
+
+}
+
+.texto h1{
+
+font-size:72px;
+
+}
+
+p{
+
+font-size:22px;
+
+}
+
+}
+/* =======================================================
+   PARTE 6
+   EFECTOS CINEMATOGRÁFICOS
+=======================================================*/
+
+
+
+/*=====================================*/
+/* BRILLO DEL FONDO */
+/*=====================================*/
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:-25%;
+
+left:-25%;
+
+width:150%;
+
+height:150%;
+
+background:
+
+radial-gradient(
+
+circle,
+
+rgba(170,100,255,.15) 0%,
+
+transparent 70%
+
+);
+
+pointer-events:none;
+
+animation:
+
+backgroundMove 20s ease-in-out infinite;
+
+z-index:-3;
+
+}
+
+
+
+@keyframes backgroundMove{
+
+0%{
+
+transform:
+
+translate(-5%,-5%) scale(1);
+
+}
+
+50%{
+
+transform:
+
+translate(5%,5%) scale(1.15);
+
+}
+
+100%{
+
+transform:
+
+translate(-5%,-5%) scale(1);
+
+}
+
+}
+
+
+
+
+
+/*=====================================*/
+/* LUZ MORADA */
+/*=====================================*/
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+right:-300px;
+
+bottom:-300px;
+
+width:650px;
+
+height:650px;
+
+background:
+
+radial-gradient(
+
+circle,
+
+rgba(183,90,255,.28),
+
+transparent 70%
+
+);
+
+pointer-events:none;
+
+filter:blur(60px);
+
+z-index:-2;
+
+}
+
+
+
+
+
+/*=====================================*/
+/* IMÁGENES */
+/*=====================================*/
+
+.imagen{
+
+overflow:hidden;
+
+border-radius:35px;
+
+}
+
+
+
+.imagen img{
+
+display:block;
+
+}
+
+
+
+
+
+/*=====================================*/
+/* MARCO PREMIUM */
+/*=====================================*/
+
+.imagen::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:35px;
+
+border:
+
+1px solid rgba(255,255,255,.18);
+
+pointer-events:none;
+
+}
+
+
+
+
+
+/*=====================================*/
+/* BOTONES */
+/*=====================================*/
+
+button{
+
+letter-spacing:1px;
+
+font-weight:700;
+
+}
+
+
+
+button:active{
+
+transform:
+
+scale(.96);
+
+}
+
+
+
+
+
+/*=====================================*/
+/* TARJETAS */
+/*=====================================*/
+
+.card{
+
+transform-style:preserve-3d;
+
+}
+
+
+
+.card:hover{
+
+transform:
+
+rotateX(4deg)
+
+rotateY(-4deg)
+
+translateY(-15px)
+
+scale(1.04);
+
+}
+
+
+
+
+
+/*=====================================*/
+/* SOMBRA DE TARJETAS */
+/*=====================================*/
+
+.card{
+
+box-shadow:
+
+0 15px 40px rgba(0,0,0,.35),
+
+0 0 25px rgba(150,80,255,.12);
+
+}
+
+
+
+
+
+/*=====================================*/
+/* TEXTO */
+/*=====================================*/
+
+.texto{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+
+.texto::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:100%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.08),
+
+transparent
+
+);
+
+transition:1s;
+
+}
+
+
+
+.texto:hover::before{
+
+left:150%;
+
+}
+
+
+
+
+
+/*=====================================*/
+/* FOTO PRINCIPAL */
+/*=====================================*/
+
+.hero{
+
+filter:
+
+brightness(.95)
+
+contrast(1.05)
+
+saturate(1.1);
+
+}
+
+
+
+
+
+/*=====================================*/
+/* VOLVER */
+/*=====================================*/
+
+.volver{
+
+box-shadow:
+
+0 10px 30px rgba(0,0,0,.25);
+
+}
+
+
+
+
+
+/*=====================================*/
+/* TITULOS */
+/*=====================================*/
+
+.texto h1{
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#ffffff,
+
+#ffd8ff,
+
+#9c67ff
+
+);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+
+
+
+
+/*=====================================*/
+/* PARRAFOS */
+/*=====================================*/
+
+.texto p{
+
+text-shadow:
+
+0 2px 10px rgba(0,0,0,.35);
+
+}
+
+
+
+
+
+/*=====================================*/
+/* PEQUEÑA ANIMACIÓN */
+/*=====================================*/
+
+.texto span{
+
+animation:
+
+pulseTag 3s infinite;
+
+}
+
+
+
+@keyframes pulseTag{
+
+0%{
+
+opacity:.7;
+
+}
+
+50%{
+
+opacity:1;
+
+transform:
+
+scale(1.05);
+
+}
+
+100%{
+
+opacity:.7;
+
+}
+
+}
+
+
+
+
+
+/*=====================================*/
+/* SEPARACIÓN */
+/*=====================================*/
+
+section{
+
+position:relative;
+
+}
+
+
+
+
+
+/*=====================================*/
+/* EFECTO EN LOS LINKS */
+/*=====================================*/
+
+a{
+
+color:#ffd5ff;
+
+text-decoration:none;
+
+transition:.35s;
+
+}
+
+
+
+a:hover{
+
+color:white;
+
+}
+
+
+
+
+
+/*=====================================*/
+/* ANIMACIÓN SUAVE */
+/*=====================================*/
+
+img{
+
+transition:
+
+transform .5s,
+
+filter .5s,
+
+box-shadow .5s;
+
+}
+/*=====================================*/
+/* TRANSICIONES */
+/*=====================================*/
+
+
+.fade-out{
+
+opacity:0;
+
+transform:scale(.98);
+
+transition:.45s;
+
+}
+
+
+
+.fade-in{
+
+animation:fadeScreen .6s ease;
+
+}
+
+
+
+@keyframes fadeScreen{
+
+0%{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
